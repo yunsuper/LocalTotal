@@ -2,7 +2,7 @@ name: maintenance-reminder
 
 on:
   schedule:
-    - cron: "0 0 1 */2 *"     # 홀수 달 1일 09:00 (KST)
+    - cron: "23 1 1 */2 *"    # 홀수 달 1일 10:23 (KST). 붐비는 UTC 0시 정각을 피함
   workflow_dispatch:
 
 permissions:

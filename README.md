@@ -248,7 +248,7 @@ GitHub에서 아래 세 가지가 자동으로 돌아갑니다(`.github/`).
 | --- | --- |
 | `dependabot.yml` | 매달 npm 패키지(`apps/api`, `apps/web` 함께)와 GitHub Actions 업데이트 PR 생성. minor·patch는 PR 하나로 묶음. `@types/node` 메이저 업데이트(Node 24 유지)와 TypeScript 7.0.x(컴파일러 API가 없어 ts-jest·`nest build` 불가, 7.1부터 다시 받음)는 제외 |
 | `workflows/test.yml` | PR마다 macOS·Windows에서 `npm ci` 후 API·웹 단위 테스트 실행 (수동 실행도 가능) |
-| `workflows/maintenance-reminder.yml` | 홀수 달 1일 09:00(KST)에 정기 점검 이슈 생성 |
+| `workflows/maintenance-reminder.yml` | 홀수 달 1일 10:23(KST)에 정기 점검 이슈 생성 |
 
 ClamAV·Node 업데이트와 Defender 제외 폴더 재확인은 각 컴퓨터에서 직접 해야 하므로, 정기 점검 이슈의 체크리스트를 따라 진행합니다. Dependabot PR은 테스트가 통과한 것을 확인한 뒤 병합합니다.
 
